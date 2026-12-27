@@ -1,130 +1,107 @@
-# Hi there! I'm Surya Suresh Kumar 👋
+<div align="center">
 
-**Independent Software Developer | AI-Assisted Engineering**
+# Hi, I'm Surya Suresh Kumar 👋
 
-Building practical software solutions for real-world business needs.
+### Independent Software Developer · AI-Assisted Engineering
 
-With a background in Linux Systems Administration and Middleware Infrastructure, I transitioned into software development, combining years of infrastructure experience with modern application development and AI-assisted engineering.
+**Building practical software for real-world business needs.**
 
-I enjoy taking an idea from requirements → design → development → testing → deployment, building solutions independently with a focus on reliability, usability and long-term maintainability.
+[![GitHub followers](https://img.shields.io/github/followers/Suryaeshwaran?style=flat&logo=github&label=Followers)](https://github.com/Suryaeshwaran)
+[![Profile views](https://komarev.com/ghpvc/?username=Suryaeshwaran&style=flat&color=blue)](https://github.com/Suryaeshwaran)
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+</div>
 
+---
 
+## About Me
 
-🚀 What I'm Building
+I combine a background in **Linux Systems Administration and Middleware Infrastructure** with modern application development.
 
-ServiceDesk_TS
+I enjoy taking an idea from **requirements → design → development → testing → deployment**, building useful software independently with a focus on reliability, security, usability and long-term maintainability.
 
-A full-stack IT Service Desk application designed for a small organization's IT support operations.
+I use AI tools as part of my engineering workflow for research, implementation support, debugging, testing and documentation — with human review and responsibility for the final result.
 
-Modern SaaS-inspired employee and administrator portals.
+## Featured Project
 
-React, TypeScript and Python FastAPI.
+### 🚀 [ServiceDesk_TS](https://github.com/Suryaeshwaran/ServiceDesk_TS)
 
-PostgreSQL, Docker Compose and Nginx.
+A full-stack IT Service Desk application designed for the support operations of a small organization.
 
-Authentication, role-based access and audit logging.
+- Modern employee and administrator portals with a SaaS-inspired interface.
+- **Frontend:** React, TypeScript and Vite.
+- **Backend:** Python and FastAPI.
+- **Data:** PostgreSQL and Alembic migrations.
+- **Infrastructure:** Docker Compose and Nginx.
+- Security-focused administration, authentication, session handling and audit logging.
 
-PharmacyApp
+## Other Projects
 
-Offline-first pharmacy billing and inventory management for Windows desktop.
+| Project | Description | Technologies |
+|---|---|---|
+| [PharmacyApp](https://github.com/Suryaeshwaran/pharmacy_app) | Offline-first pharmacy billing and inventory management for Windows desktop. | Flutter · Dart · SQLite · Drift |
+| [Jewel Stock](https://github.com/Suryaeshwaran/jewel_stock) | Jewellery stock and inventory management. | Flutter · Dart · SQLite |
+| [Vasool](https://github.com/Suryaeshwaran/Vasool) | Lending and collection tracking for Android. | Flutter · Dart · Firebase |
+| [Xpense](https://github.com/Suryaeshwaran/Xpense) | Personal finance tracking with an offline-first approach. | Flutter · Dart · SQLite |
 
-Flutter, Dart and SQLite (Drift).
+## Technology Stack
 
-Billing, inventory, expiry tracking and reports.
+**Frontend & Application Development**
 
-Backup and restore capabilities.
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
-Jewel Stock
+**Backend & Data**
 
-Desktop jewellery inventory management application.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
-Flutter and SQLite.
+**Infrastructure & Engineering**
 
-Practical retail inventory workflows.
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-Vasool
+**AI-Assisted Development**
 
-Android application for lending and collection tracking.
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat&logo=openai&logoColor=white)
 
-Flutter and Firebase.
+AI-assisted research, coding, debugging, test development and technical documentation — supported by human review.
 
-Daily and monthly collection management.
+## Professional Background
 
-Xpense
+My earlier work focused on Linux Systems Administration and enterprise middleware, including:
 
-Offline-first personal finance tracking application.
+- IBM WebSphere Application Server
+- JBoss / WildFly
+- Apache Tomcat
+- IBM DB2
+- Linux systems and application infrastructure
 
-Flutter and SQLite (Drift).
+I bring that operational perspective into software development: understanding how applications are deployed, maintained, secured and supported — not just how they are coded.
 
-Income, expenses, credit and deposit tracking.
+## Engineering Principles
 
-🛠️ Technology Stack
+- Build around real business requirements.
+- Prefer offline-first, cost-effective solutions where they make sense.
+- Value open-source technologies and self-hosted infrastructure.
+- Prioritize security, maintainability and practical usability.
+- Use AI to accelerate the work, not to replace engineering judgement.
 
-Frontend & Application Development
+---
 
-React · TypeScript · JavaScript
+<div align="center">
 
-Flutter · Dart
+**Learning continuously · Building independently · Solving real-world problems**
 
-Backend & Database
+[![GitHub](https://img.shields.io/badge/GitHub-Suryaeshwaran-181717?style=flat&logo=github)](https://github.com/Suryaeshwaran)
 
-Python · FastAPI · REST APIs
-
-PostgreSQL · SQLite · Drift
-
-Firebase
-
-Infrastructure & DevOps
-
-Linux · Docker · Docker Compose
-
-Nginx · Git · GitHub
-
-CI/CD · Automated Testing
-
-AI-Assisted Engineering
-
-Claude · ChatGPT
-
-AI-assisted coding, debugging, testing and documentation
-
-AI-supported development workflows with human review
-
-💡 My Approach
-
-Build software around actual business requirements.
-
-Prefer offline-first and cost-effective architectures where appropriate.
-
-Value open-source technologies and self-hosted infrastructure.
-
-Focus on maintainability, security and practical usability.
-
-Use AI as an engineering assistant, while retaining responsibility for design decisions, code quality and validation.
-
-🧩 Background
-
-Previously worked in Linux Systems Administration and Middleware Infrastructure, with experience across:
-
-IBM WebSphere Application Server
-
-JBoss / WildFly
-
-Apache Tomcat
-
-IBM DB2
-
-Linux systems and enterprise application infrastructure
-
-Now bringing that infrastructure experience into modern software engineering.
-
-Learning continuously. Building independently. Solving real-world problems through software.
+</div>
